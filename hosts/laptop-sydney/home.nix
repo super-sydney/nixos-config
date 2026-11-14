@@ -78,7 +78,7 @@
       pop-shell.enable = true;
       quick-settings-audio-panel.enable = true;
       quicksettings-audio-devices-renamer.enable = true;
-      rounded-window-corners-reborn.enable = true;
+      # rounded-window-corners-reborn.enable = true;
       # screen-rotate.enable = true;
       user-themes.enable = true;
       vitals.enable = true;

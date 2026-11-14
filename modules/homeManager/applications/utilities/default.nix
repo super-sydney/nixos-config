@@ -22,5 +22,6 @@
     ./sound-juicer.nix
     ./todoist.nix
     ./zen-browser.nix
+    ./zotero.nix
   ];
 }

@@ -59,6 +59,7 @@
   sound-juicer.enable = true;
   todoist.enable = true;
   zenBrowser.enable = true;
+  zotero.enable = true;
 
   # Desktop
   gtkTheme.enable = true;

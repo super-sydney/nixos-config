@@ -71,6 +71,7 @@
   nix-ld.enable = true;
   nvtop.enable = true;
   opentabletdriver.enable = true;
+  openlogi.enable = true;
   steam.enable = true;
   syncthing.enable = true;
   virtualisation.enable = true;

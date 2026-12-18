@@ -10,7 +10,7 @@
     ./libreoffice.nix
     ./obs-studio.nix
     ./obsidian.nix
-    ./openlogi.nix
+    ./omnissa-horizon.nix
     ./pika-backup.nix
     ./picard.nix
     ./piper.nix

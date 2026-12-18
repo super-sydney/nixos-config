@@ -13,9 +13,6 @@
   };
 
   config = lib.mkIf config.openlogi.enable {
-    programs.openlogi = {
-      enable = true;
-      # launchAtLogin = true;
-    };
+    programs.openlogi.enable = true;
   };
 }

@@ -17,9 +17,7 @@ in
 
   config = mkIf cfg.enable {
     environment.systemPackages = with pkgs; [
-      nvtopPackages.nvidia
-      nvtopPackages.amd
-
+      nvtop
     ];
   };
 }
